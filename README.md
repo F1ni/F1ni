@@ -63,20 +63,4 @@ I study AI at King’s College London and build software, games and applied AI p
 
 </details>
 
-## Glimpse · Android photo journal
 
-<p>
-  <img src="media/app-overview.webp" alt="Glimpse on Android showing the timeline, a captioned photo and the home-screen widget" width="640">
-</p>
-
-**An offline photo journal with a timeline, photo captions and a home-screen widget.** Browse past entries or pin a memory to your home screen.
-
-[Get it on Google Play](https://play.google.com/store/apps/details?id=com.arnav.glimpse)
-
-<details>
-<summary>See more Glimpse screenshots</summary>
-
-<img src="media/time-travel.webp" alt="The Time Travel screen showing past entries in a vertical photo timeline" width="200">
-<img src="media/photo-caption.webp" alt="A Glimpse journal photo with a caption over a sunset" width="200">
-
-</details>

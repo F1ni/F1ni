@@ -4,16 +4,16 @@ I study AI at King’s College London and build software, games and applied AI p
 
 [LinkedIn](https://uk.linkedin.com/in/arnav-gupta-22d2)
 
-## Guess That Bollywood / K-Pop · Multiplayer music game
+## Hands-Free Computer Control · Computer vision
 
 <p>
-  <a href="https://www.guessthatbollywood.com/"><img src="media/bollywood-solo.webp" alt="Guess That Bollywood solo game with song-era filters, a listening dial and a field for guesses" width="310"></a>
-  <!--<a href="https://www.guessthatkpop.com/"><img src="media/kpop-solo.webp" alt="Guess That K-Pop solo game with playlist options, a record-shaped play button and track search" width="310"></a>-->
+  <img src="media/gesture-demo.gif" alt="The controller tracks one hand, then displays a virtual keyboard when a second hand enters the camera view" width="640">
 </p>
 
-**Guess the song from a clip as short as 0.1 seconds.** - currently at 500-700 players per week
+**Use hand gestures to control a mouse and keyboard through just a webcam.** The controller uses a custom hand-landmark dataset, adaptive calibration and prediction smoothing.
 
-[Play Bollywood](https://www.guessthatbollywood.com/) · [Play K-Pop](https://www.guessthatkpop.com/)
+[Source code](https://github.com/F1ni/Gesture-Controlled-Mouse-and-Keyboard) · [Full demo](https://www.linkedin.com/feed/update/urn:li:activity:7376743246259036161/)
+
 
 ## Moveinity · Dance game
 
@@ -27,15 +27,16 @@ I study AI at King’s College London and build software, games and applied AI p
 
 <img src="media/moveinity-practice.gif" alt="A WebGL avatar performs a generated hip-hop routine in Moveinity’s solo practice mode" width="640">
 
-## Hands-Free Computer Control · Computer vision
+## Guess That Bollywood / K-Pop · Multiplayer music game
 
 <p>
-  <img src="media/gesture-demo.gif" alt="The controller tracks one hand, then displays a virtual keyboard when a second hand enters the camera view" width="640">
+  <a href="https://www.guessthatbollywood.com/"><img src="media/bollywood-solo.webp" alt="Guess That Bollywood solo game with song-era filters, a listening dial and a field for guesses" width="310"></a>
+  <!--<a href="https://www.guessthatkpop.com/"><img src="media/kpop-solo.webp" alt="Guess That K-Pop solo game with playlist options, a record-shaped play button and track search" width="310"></a>-->
 </p>
 
-**Use hand gestures to control a mouse and keyboard through just a webcam.** The controller uses a custom hand-landmark dataset, adaptive calibration and prediction smoothing.
+**Guess the song from a clip as short as 0.1 seconds.** - currently at 500-700 players per week
 
-[Source code](https://github.com/F1ni/Gesture-Controlled-Mouse-and-Keyboard) · [Full demo](https://www.linkedin.com/feed/update/urn:li:activity:7376743246259036161/)
+[Play Bollywood](https://www.guessthatbollywood.com/) · [Play K-Pop](https://www.guessthatkpop.com/)
 
 ## Beginner Investing Research Skill · Research tool
 
